@@ -57,22 +57,35 @@ rel="noopener noreferrer" class="btn btn-ghost" id="whatsapp"><span data-i18n="b
     <div class="card-header"><div class="dots"><i style="background:var(--red)"></i><i style="background:var(--yellow)"></i><i style="background:var(--green)"></i></div><span data-i18n="projects_exe">Projetos.exe</span></div>
     <div class="card-body">
       <div class="case">
-        <div class="case-top"><h4 data-i18n="p1_title">Agente de IA de atendimento virtual</h4><span class="badge online">● online</span></div>
+        <div class="case-top">
+              <h4 data-i18n="p1_title">Agente de IA de atendimento virtual</h4><span class="badge online">● online</span></div>
         <p data-i18n="p1_desc">Bot que lê documentos oficiais sobre as políticas da empresa, responde dúvidas técnicas e reduz 70% do tempo de primeira resposta. Avaliado com 200 perguntas armadilha.</p>
         <div class="stack"><span>Python</span><span>LangChain</span><span>RAG</span><span>GPT-4o</span></div>
-        <div class="actions"><a href="#" class="btn btn-primary" style="opacity:0.5;pointer-events:none" data-i18n="soon">Em breve</a><a href="https://github.com/emanuelP505" target="_blank" class="btn btn-ghost">GitHub</a></div>
+        <div class="actions">
+              
+                  <a  href="https://github.com/emanuelP505/AGENTE_BUMBAM_BUY_RAG" target="_blank" class="btn btn-ghost">
+                        <span data-i18n="btn_desc">Ver no GitHub</span>
+                        <i class="fab fa-github"></i></a></div>
       </div>
       <div class="case">
         <div class="case-top"><h4 data-i18n="p2_title">Plataforma de gestão escolar</h4><span class="badge online">● online</span></div>
         <p data-i18n="p2_desc">Sistema para automatizar relatórios, avisos e boletins. Gestão administrativa e pedagógica completa para escolas de Luanda.</p>
         <div class="stack"><span>NodeJS</span><span>PostgreSQL</span><span>Vercel</span></div>
-        <div class="actions"><a class="btn btn-primary" style="opacity:0.5;pointer-events:none" data-i18n="soon">Em breve</a></div>
+        <div class="actions">
+                  <a target="_blank" class="btn btn-ghost" href="https://github.com/emanuelP505/EduGest-Showcase">
+                        <span data-i18n="btn_desc" >Ver no GitHub</span>
+                        <i class="fab fa-github"></i></a>
+     
+        </div>
+            
       </div>
       <div class="case">
         <div class="case-top"><h4 data-i18n="p3_title">Sistema de Alocação de Estágios - IPCM</h4><span class="badge dev" data-i18n="in_dev">● em dev</span></div>
         <p data-i18n="p3_desc">Plataforma para gestão de perfis, inscrições e alocação automática de estágios. Matching inteligente entre finalistas e empresas. Reduz 80% do trabalho manual.</p>
         <div class="stack"><span>PostgreSQL</span><span>Node.js</span><span>Vercel</span><span>JWT</span></div>
-        <div class="actions"><a class="btn btn-primary" style="opacity:0.5;pointer-events:none" data-i18n="soon">Em breve</a></div>
+        <div class="actions">
+              <a class="btn btn-primary" style="opacity:0.5;pointer-events:none" data-i18n="soon">Em breve</a>
+               </div>
       </div>
     </div>
   </div>
@@ -104,13 +117,15 @@ rel="noopener noreferrer" class="btn">emanuelgoncalves380@gmail.com</a>
 <footer class="footer">
   <span>© 2026 Emanuel G. Gonçalves</span>
   <span><a href="https://github.com/emanuelP505" target="_blank"
-rel="noopener noreferrer">GitHub</a> · <a href="https://linkedin.com/in/emanuel-gonçalves" target="_blank"
-rel="noopener noreferrer">LinkedIn</a> · Luanda / Remoto</span>
+rel="noopener noreferrer">GitHub <i class="fab fa-github"></i></a> · 
+        <a href="https://www.instagram.com/emanuelp_dev?exln=bXVyZHV4bGZycWJv" target="_blank"
+rel="noopener noreferrer">Instagram <i class="fab fa-instagram"></i></a> · Luanda / Remoto</span>
 </footer>
 
 <script>
 const translations = {
   pt: {
+       
     nav_status: "Disponível para novos projetos", hero_1: "EMANUEL", hero_2: "GONÇALVES",
     hero_sub: "Fullstack Developer building AI-powered products.",
     hero_tag: "Converto problemas e ideias abstratas em soluções escaláveis através do código",
@@ -120,9 +135,10 @@ const translations = {
     p3_title: "Sistema de Alocação de Estágios - IPCM", p3_desc: "Plataforma para gestão de perfis, inscrições e alocação automática de estágios. Matching inteligente entre finalistas e empresas. Reduz 80% do trabalho manual.",
     soon: "Em breve", in_dev: "● em dev",
     hard: "Hard Skills", advanced: "Avançado", soft: "Soft Skills", soft1: "Entrega sem desculpa", soft2: "Comunicação direta", soft3: "Aprende rápido e documenta",
-    cta_title: "Quer organizar teus dados?", cta_text: "Se tua empresa tem dado espalhado no WhatsApp e Excel, eu organizo e coloco IA em cima. 1 call, 0 buzzword."
-  },
+    cta_title: "Quer organizar teus dados?", cta_text: "Se tua empresa tem dado espalhado no WhatsApp e Excel, eu organizo e coloco IA em cima. 1 call, 0 buzzword.",
+  btn_desc:"Ver no GitHub" },
   en: {
+        
     nav_status: "Available for new projects", hero_1: "EMANUEL", hero_2: "GONÇALVES",
     hero_sub: "Fullstack Developer building AI-powered products.",
     hero_tag: "I turn abstract problems and ideas into scalable solutions through code",
@@ -133,6 +149,7 @@ const translations = {
     soon: "Coming soon", in_dev: "● in dev",
     hard: "Hard Skills", advanced: "Advanced", soft: "Soft Skills", soft1: "No-excuses delivery", soft2: "Direct communication", soft3: "Fast learner, documents everything",
     cta_title: "Need to organize your data?", cta_text: "If your company has data scattered across WhatsApp and Excel, I organize it and put AI on top. 1 call, 0 buzzword."
+        ,btn_desc:"See in GitHub"
   }
 };
 
