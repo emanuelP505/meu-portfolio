@@ -1099,3 +1099,38 @@ body {
     transform: none;
   }
 }
+
+
+.case {
+  padding: 0;
+  overflow: hidden;
+}
+
+.case-image {
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+  background: #1c1c1f;
+}
+
+.case-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.case-content {
+  padding: 20px 22px 22px;
+}
+
+@media (max-width: 480px) {
+  .case-image {
+    height: 150px;
+  }
+
+  .case-content {
+    padding: 15px;
+  }
+}
